@@ -8,6 +8,9 @@
 - [commit-message](skills/commit-message/SKILL.md) — сообщения коммитов
   на русском языке по Conventional Commits. Заголовок отвечает на вопрос
   «Что было сделано?»: `fix: Исправлено отображение меню`.
+- [project-icons](skills/project-icons/SKILL.md) — собственные SVG-иконки
+  в едином стиле для разных проектов: геометрические помощники, предпросмотр
+  и проверка читаемости без сторонних наборов иконок.
 
 ## Установка
 
@@ -52,8 +55,12 @@ npx skills add /absolute/path/to/skills --skill commit-message
 
 ```text
 skills/
-└── commit-message/
-    └── SKILL.md
+├── commit-message/
+│   └── SKILL.md
+└── project-icons/
+    ├── SKILL.md
+    ├── assets/
+    └── scripts/
 README.md
 CONTRIBUTING.md
 ```
